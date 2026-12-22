@@ -87,37 +87,12 @@ Building intelligent applications, solving real-world problems, and continuously
 
 ---
 
-## 📈 GitHub Statistics
+## 📈 GitHub Wrapped
 
 <p align="center">
   <a href="https://www.gitskins.com/kapil31jangid/wrapped?look=squares">
     <img src="https://www.gitskins.com/api/card/wrapped?username=kapil31jangid&look=squares" alt="My GitHub Wrapped" />
   </a>
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kapil31jangid&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kapil31jangid&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kapil31jangid&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 📊 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kapil31jangid&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=kapil31jangid&theme=tokyonight&no-frame=true&column=4"/>
 </p>
 
 ---
