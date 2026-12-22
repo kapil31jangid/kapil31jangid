@@ -26,32 +26,50 @@ Building intelligent applications, solving real-world problems, and continuously
 
 ## 🚀 Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Alembic-6BA81E?style=for-the-badge" />
-</p>
+### Languages & Frameworks
 
 <p>
-  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%20Agents-2563EB?style=for-the-badge&logo=authelia&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP-5C5C5C?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" height="45" alt="Python" /></a>
+  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="45" alt="C/C++" /></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" height="45" alt="FastAPI" /></a>
+  <a href="https://typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /></a>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" height="45" alt="React" /></a>
+  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" height="45" alt="Node.js" /></a>
 </p>
 
+### Databases & ORMs
+
 <p>
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /></a>
+  <a href="https://neon.com/"><img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black" height="45" alt="Neon" /></a>
+  <a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" height="45" alt="Supabase" /></a>
+  <a href="https://www.sqlalchemy.org/"><img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" height="45" alt="SQLAlchemy" /></a>
+  <a href="https://alembic.sqlalchemy.org/"><img src="https://img.shields.io/badge/Alembic-6BA81E?style=for-the-badge" height="45" alt="Alembic" /></a>
+</p>
+
+### AI & Data
+
+<p>
+  <a href="https://ai.google.dev/"><img src="https://skillicons.dev/icons?i=gcp" height="45" alt="Generative AI" /></a>
+  <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="45" alt="LangChain" /></a>
+  <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-5C5C5C?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" height="45" alt="MCP" /></a>
+  <a href="https://ai.google.dev/gemini-api/docs"><img src="https://skillicons.dev/icons?i=gcp" height="45" alt="Gemini API" /></a>
+  <a href="https://python.langchain.com/docs/concepts/rag/"><img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" height="45" alt="RAG" /></a>
+  <a href="https://en.wikipedia.org/wiki/AI_agent"><img src="https://img.shields.io/badge/AI%20Agents-2563EB?style=for-the-badge" height="45" alt="AI Agents" /></a>
+</p>
+
+### Cloud & Tools
+
+<p>
+  <a href="https://cloud.google.com/"><img src="https://skillicons.dev/icons?i=gcp" height="45" alt="Google Cloud" /></a>
+  <a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" height="45" alt="AWS" /></a>
+  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="45" alt="Docker" /></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="45" alt="Git" /></a>
+  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub" /></a>
+  <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" height="45" alt="Linux" /></a>
+  <a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel" height="45" alt="Vercel" /></a>
+  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="45" alt="VS Code" /></a>
 </p>
 
 ---
