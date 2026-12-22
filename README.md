@@ -90,7 +90,9 @@ Building intelligent applications, solving real-world problems, and continuously
 ## 📈 GitHub Statistics
 
 <p align="center">
-  [![My GitHub Wrapped](https://www.gitskins.com/api/card/wrapped?username=kapil31jangid&look=squares)](https://www.gitskins.com/kapil31jangid/wrapped?look=squares)
+  <a href="https://www.gitskins.com/kapil31jangid/wrapped?look=squares">
+    <img src="https://www.gitskins.com/api/card/wrapped?username=kapil31jangid&look=squares" alt="My GitHub Wrapped" />
+  </a>
 </p>
 
 <p align="center">
