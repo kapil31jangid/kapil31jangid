@@ -90,6 +90,10 @@ Building intelligent applications, solving real-world problems, and continuously
 ## 📈 GitHub Statistics
 
 <p align="center">
+  [![My GitHub Wrapped](https://www.gitskins.com/api/card/wrapped?username=kapil31jangid&look=squares)](https://www.gitskins.com/kapil31jangid/wrapped?look=squares)
+</p>
+
+<p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=kapil31jangid&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kapil31jangid&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
